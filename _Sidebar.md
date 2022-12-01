@@ -1,8 +1,8 @@
 # CSIEM Data Wiki
 - [Home][home]
-- [Data Catalogue][techdocs]
+	- [Data Catalogue][techdocs]
 - [Downloads][usermanual]
-- [Downloads#Downloads2][usermanual]
+	- [Downloads][usermanual]
 
 
 [home]: https://github.com/AquaticEcoDynamics/csiem-data/wiki
