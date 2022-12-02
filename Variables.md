@@ -2,7 +2,7 @@
 
 
 <sub>
-<table width="100%">
+<table>
 <tr>
 <th>Variable ID</th>
 <th>Name</th>
