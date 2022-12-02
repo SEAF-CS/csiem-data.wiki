@@ -1,7 +1,7 @@
 ## CSIEM Variables
 
 
-<font size="5" face="Courier New" >
+<font size="2" face="Courier New" >
 <table>
 <tr>
 <th>Variable ID</th>
