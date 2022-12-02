@@ -1,7 +1,7 @@
 ##BOM
 ##IDY
 ###9215
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/BOM/IDY/BOM_9215/map.png "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/BOM/IDY/BOM_9215/Map.png "Basemap")
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/BOM/IDY/BOM_9215/var00153.png "Image")

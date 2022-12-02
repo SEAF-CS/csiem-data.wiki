@@ -1,7 +1,7 @@
 ##DWER
 ##CANEST
 ###6160487
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6160487/map.png "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6160487/Map.png "Basemap")
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6160487/var00133.png "Image")

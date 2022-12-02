@@ -1,7 +1,7 @@
 ##DWER
 ##CSMWQ
 ###6142988
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CSMWQ/DWER_6142988/map.png "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CSMWQ/DWER_6142988/Map.png "Basemap")
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CSMWQ/DWER_6142988/var00025.png "Image")

@@ -1,7 +1,7 @@
 ##IMOS
 ##BGC
 ###NRSROT BGC
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/IMOS/BGC/IMOS_NRSROT_BGC/map.png "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/IMOS/BGC/IMOS_NRSROT_BGC/Map.png "Basemap")
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/IMOS/BGC/IMOS_NRSROT_BGC/var00223.png "Image")

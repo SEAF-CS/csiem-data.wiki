@@ -1,7 +1,7 @@
 ##DWER
 ##SWANCATCH
 ###616087
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616087/map.png "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616087/Map.png "Basemap")
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616087/var00145.png "Image")
