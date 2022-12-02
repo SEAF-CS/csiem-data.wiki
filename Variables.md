@@ -2,7 +2,7 @@
 
 
 <font size="2" face="Courier New" >
-<table>
+<table width="100%">
 <tr>
 <th>Variable ID</th>
 <th>Name</th>
