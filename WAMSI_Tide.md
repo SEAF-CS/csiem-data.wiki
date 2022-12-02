@@ -1,6 +1,0 @@
-#WAMSI: Tide
-
-
-
-
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/WAMSI_Tide.png "Basemap")
