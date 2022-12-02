@@ -1,7 +1,7 @@
 ##CSMC
 ##CSMWQ MAFRL
 ###CS5
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/CSMC/CSMWQ_MAFRL/CSMC_CS5map.png "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/CSMC/CSMWQ_MAFRL/CSMC_CS5/map.png "Basemap")
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/CSMC/CSMWQ_MAFRL/CSMC_CS5/var00025.png "Image")

@@ -1,0 +1,36 @@
+##DWER
+##SWANCATCH
+###616088
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/map.png "Basemap")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00145.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00142.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00146.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00149.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00143.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00147.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00150.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00144.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00148.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/SWANCATCH/DWER_616088/var00151.png "Image")
+
+
