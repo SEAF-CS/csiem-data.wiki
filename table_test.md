@@ -46,9 +46,6 @@
 
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
-| Integrated Marine Observing System | IMOS | AMNM Mooring | AMNMMOORING | HYDRO Sensor | Data Lake |
-| Integrated Marine Observing System | IMOS | BGC | BGC | WQ Grab | Data Lake |
-| Integrated Marine Observing System | IMOS | ANMN Burst/Profiles | AMNMProfile | WQ Profile | Data Lake |
 | Department of Water and Environmental Regulation | DWER | Cockburn Sound Moorings | CSMOORING | WQ Sensor | Data Lake |
 | Tronox Kwinana Pigment Plant | TKPP | Tronox Kwinana Pigment Plant | TKPP-WQ | SED Grab | Data Lake |
 | Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP3 | WQ Grab | Data Lake |
@@ -63,6 +60,9 @@
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
 | Bureau of Meteorology | BOM | Weather | IDY | MET General | Data Warehouse |
+| Integrated Marine Observing System | IMOS | AMNM Mooring | AMNMMOORING | HYDRO Sensor | Data Warehouse |
+| Integrated Marine Observing System | IMOS | BGC | BGC | WQ Grab | Data Warehouse |
+| Integrated Marine Observing System | IMOS | ANMN Burst/Profiles | AMNMProfile | WQ Profile | Data Warehouse |
 | Department of Water and Environmental Regulation | DWER | Swan Canning Estuary Monitoring | SWANEST | WQ Grab | Data Warehouse |
 | Department of Water and Environmental Regulation | DWER | Swan Catchment Sampling | SWANCATCH | WQ GRAB; HYDRO Flow | Data Warehouse |
 | Department of Water and Environmental Regulation | DWER | Canning River Estuary Sampling | CANEST | WQ Grab | Data Warehouse |
