@@ -13,7 +13,7 @@
 [catalogue]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Catalogue
 [variables]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Variables
 ## Data
-- [BOM: IDY][ https://github.com/AquaticEcoDynamics/csiem-data/wiki/BOM_IDY.md]
+- [BOM: IDY][https://github.com/AquaticEcoDynamics/csiem-data/wiki/BOM_IDY.md]
 - [CSMC: CSMWQ-MAFRL][ https://github.com/AquaticEcoDynamics/csiem-data/wiki/CSMC_CSMWQ-MAFRL.md]
 - [CSMC: IDY][ https://github.com/AquaticEcoDynamics/csiem-data/wiki/CSMC_IDY.md]
 - [DOT: CSMWQ-MAFRL][ https://github.com/AquaticEcoDynamics/csiem-data/wiki/DOT_CSMWQ-MAFRL.md]
