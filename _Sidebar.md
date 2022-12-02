@@ -1,4 +1,4 @@
-<img src="https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/aed-transparent-background.png" width="500" height="200">  
+<img src="https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/aed-transparent-background.png">  
 # CSIEM Data Wiki
 
 - [Home][home]
