@@ -2,7 +2,7 @@
 
 
 | Variable ID | Name | Units | Symbol | Programmatic Name | 
-| :--- | :----: | :----: | :----: | ---: |
+| :--- | :----: | :----: | :----: | :--- |
 | var00001 | E coli | cfu/100mL | C_{ecoli} | e_coli |
 | var00002 | Enterococci | cfu/100mL | C_{entercocci} | enterococci |
 | var00003 | TN:TP | mg N / mg P | TN:TP | tn_tp_ratio |
