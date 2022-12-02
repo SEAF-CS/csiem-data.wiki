@@ -4,11 +4,10 @@
 # CSIEM Data Wiki
 
 - [Home][home]
-	- [Data Catalogue][techdocs]
-- [Downloads][usermanual]
-	- [Downloads][usermanual]
+- [Data Catalogue][catalogue]
+- [Variable Catalogue][variables]
 
 
 [home]: https://github.com/AquaticEcoDynamics/csiem-data/wiki
-[techdocs]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/second-page
-[usermanual]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/third-page
+[catalogue]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Catalogue
+[variables]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Variables
