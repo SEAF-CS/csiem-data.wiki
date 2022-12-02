@@ -1,6 +1,7 @@
 ## High Priority
 
 
+<sub>
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
 | Fremantle Ports Authority | FPA | FPA WQ Sampling | FPAWQ | WQ Grab | Action Required |
@@ -14,11 +15,13 @@
 | Water Corporation | WC | Perth Seawater Desalination Plant | PSDP-SCADA | WQ Sensor | Action Required |
 | Water Corporation | WC | Perth Seawater Desalination Plant | PSDP-WQ | WQ Grab | Action Required |
 | Water Corporation | WC | Perth Seawater Desalination Plant | PSDP-BRINE | HYDRO Sensor | Action Required |
+</sub>
 
 
 ## Medium Priority
 
 
+<sub>
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
 | Department of Primary Industries and Regional Development | DPRID | Automatic Weather Stations | AWS | MET General | Action Required |
@@ -27,11 +30,13 @@
 | Water Corporation | WC | Perth Coastal Waters 1995 |  |  | Action Required |
 | Department of Biodiversity, Conservation and Attractions | DBCA | Cockburn Sound Env Study (1970) | DEC-CSES |  | Action Required |
 | Department of Water and Environmental Regulation | DWER | Souther Metropolitan Coastal Waters (1990) | EPA-SMCW |  | Action Required |
+</sub>
 
 
 ## Low Priority
 
 
+<sub>
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
 | Bureau of Meteorology | BOM | Australian Baseline Sea Level Monitoring Project | IDO | HYDRO Level | Action Required |
@@ -39,11 +44,13 @@
 | Bureau of Meteorology | BOM | Australian Groundwater Data | NGIS | GW Level | Action Required |
 | University of Western Australia | UWA | CWR studies | CWR | WQ Sensor; HYDRO Sensor | Action Required |
 | University of Western Australia | UWA | SCEVO | AED | WQ Grab;WQ Sensor;WQ Profile;HYDRO Flow | Action Required |
+</sub>
 
 
 ## Import Require
 
 
+<sub>
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
 | Department of Water and Environmental Regulation | DWER | Cockburn Sound Moorings | CSMOORING | WQ Sensor | Data Lake |
@@ -52,11 +59,13 @@
 | Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP3.1 | WQ Sensor | Data Lake |
 | University of Western Australia | UWA | CWR CTD Profiling | CWRCTD | WQ Sensor | Data Lake |
 | University of Western Australia | UWA | GK-PAR | GK-PAR | WQ Sensor | Data Lake |
+</sub>
 
 
 ## Import Finalised
 
 
+<sub>
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
 | Bureau of Meteorology | BOM | Weather | IDY | MET General | Data Warehouse |
@@ -70,3 +79,4 @@
 | Department of Transport | DOT | Coastal Data | TIDE | HYDRO Level | Data Warehouse |
 | Cockburn Sound Management Council | CSMC | Cockburn Sound Marine Water Quality Monitoring | CSMWQ-MAFRL | WQ Grab | Data Warehouse |
 | Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP5.1 | WQ Sensor; HYDRO Sensor; HYDRO Level | Data Warehouse |
+</sub>
