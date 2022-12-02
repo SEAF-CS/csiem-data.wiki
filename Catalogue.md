@@ -3,7 +3,6 @@
 
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
-| Department of Primary Industries and Regional Development | DPRID | Automatic Weather Stations | AWS | MET General | Action Required |
 | Fremantle Ports Authority | FPA | FPA WQ Sampling | FPAWQ | WQ Grab | Action Required |
 | Fremantle Ports Authority | FPA | FPA ADCP | FPAADCP | HYDRO Sensor | Action Required |
 | Fremantle Ports Authority | FPA | Fremantle Bulk Terminal | FBT-WQ | WQ Grab | Action Required |
@@ -22,6 +21,7 @@
 
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
+| Department of Primary Industries and Regional Development | DPRID | Automatic Weather Stations | AWS | MET General | Action Required |
 | BP Refinery | BPR | BP Refinery Kwinana | BPR-WQ | WQ Grab | Action Required |
 | CSBP Limited | CSBP | CSBP Limited | CSBP-WQ | WQ Grab | Action Required |
 | Water Corporation | WC | Perth Coastal Waters 1995 |  |  | Action Required |
