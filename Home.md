@@ -1,9 +1,12 @@
-# Welcome to the csiem-data wiki!
+# CSIEM Environmental Information Management
 
-## This is the wiki
+The goal of the CSIEM Environmental Information Management framework, as presented herein, is to allow compatibility, inter-operability and between crticial data assets, and version control as is required for the development of a comprehensive and integrated modelling platform.
 
-### Heading 3
+The framework can be viewed as three separate systems:
 
-* Test of bullet points
+Data Collation
+Data Governance & Reporting
+Data Integration
+The relationship between the various iniatives, the CSIEM Environmental Information Management framework, and downstream model applications are outlined schematically below.
 
-Hello world
+![CSIEM Environmental Information Management](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/Information_Management.png "CSIEM Environmental Information Management")
