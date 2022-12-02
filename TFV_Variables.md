@@ -131,57 +131,12 @@
 | *var00126* | DOP Mineralisation Rate | WQ_DIAG_OGM_DOP_MIN | mmol P/m^3/d | 1.0000 |
 | *var00127* | DOC Mineralisation Rate (anaerobic) | WQ_DIAG_OGM_DOC_ANAEROBIC | mmol C/m^3/d | 1.0000 |
 | *var00128* | DOC Mineralisation Rate (denitrification) | WQ_DIAG_OGM_DOC_DENIT | mmol C/m^3/d | 1.0000 |
-| *var00129* | Wind Direction | N/A | N/A |  NaN |
-| *var00130* | Wind Speed | N/A | N/A |  NaN |
-| *var00131* | Chlorophyll-b | N/A | N/A |  NaN |
-| *var00132* | Chlorophyll-c | N/A | N/A |  NaN |
-| *var00133* | Cloud Cover | N/A | N/A |  NaN |
-| *var00134* | Conductivity | N/A | N/A |  NaN |
-| *var00135* | Flow Status | N/A | N/A |  NaN |
-| *var00136* | Total TKN | N/A | N/A |  NaN |
 | *var00137* | pH | WQ_CAR_PH |  | 1.0000 |
-| *var00138* | Phaeophytin a | N/A | N/A |  NaN |
-| *var00139* | Total Alkalinity | N/A | N/A |  NaN |
 | *var00140* | Secchi depth | SECCHI_DEPTH | m | 1.0000 |
-| *var00141* | Tide status | N/A | N/A |  NaN |
-| *var00142* | Max Discharge | N/A | N/A |  NaN |
-| *var00143* | Mean Discharge | N/A | N/A |  NaN |
-| *var00144* | Min Discharge | N/A | N/A |  NaN |
 | *var00145* | Discharge | FLOW | ML | 1.0000 |
-| *var00146* | Max Stage Height CTF | N/A | N/A |  NaN |
-| *var00147* | Mean Stage Height CTF | N/A | N/A |  NaN |
-| *var00148* | Min Stage Height CTF | N/A | N/A |  NaN |
-| *var00149* | Max Stage Height | N/A | N/A |  NaN |
 | *var00150* | Mean Stage Height | H | m | 1.0000 |
-| *var00151* | Min Stage Height | N/A | N/A |  NaN |
 | *var00152* | Precipitation | PRECIP | m | 1.0000 |
-| *var00153* | Air Temperature | N/A | N/A |  NaN |
-| *var00154* | Wet Bulb Air Temperature | N/A | N/A |  NaN |
-| *var00155* | Dew Point Temperature | N/A | N/A |  NaN |
-| *var00156* | Relative Humidity | N/A | N/A |  NaN |
 | *var00157* | Max Wind Speed | MAX_WIND_SPEED | m/s | 1.0000 |
-| *var00158* | Cloud amount of first group in eighths | N/A | N/A |  NaN |
-| *var00159* | Cloud height of first group | N/A | N/A |  NaN |
-| *var00160* | Cloud amount of second group in eighths | N/A | N/A |  NaN |
-| *var00161* | Cloud height of second group | N/A | N/A |  NaN |
-| *var00162* | Cloud amount of third group in eighths | N/A | N/A |  NaN |
-| *var00163* | Cloud height of third group | N/A | N/A |  NaN |
-| *var00164* | Cloud amount of fourth group in eighths | N/A | N/A |  NaN |
-| *var00165* | Cloud height of fourth group | N/A | N/A |  NaN |
-| *var00166* | Ceilometer cloud amount of first group | N/A | N/A |  NaN |
-| *var00167* | Ceilometer cloud height of first group | N/A | N/A |  NaN |
-| *var00168* | Ceilometer cloud amount of second group | N/A | N/A |  NaN |
-| *var00169* | Ceilometer cloud height of second group | N/A | N/A |  NaN |
-| *var00170* | Ceilometer cloud amount of third group | N/A | N/A |  NaN |
-| *var00171* | Ceilometer cloud height of third group | N/A | N/A |  NaN |
-| *var00172* | Ceilometer sky clear flag | N/A | N/A |  NaN |
-| *var00173* | Horizontal visibility | N/A | N/A |  NaN |
-| *var00174* | AWS visibility | N/A | N/A |  NaN |
-| *var00175* | Present weather in code | N/A | N/A |  NaN |
-| *var00176* | Mean sea level pressure | N/A | N/A |  NaN |
-| *var00177* | Station level pressure | N/A | N/A |  NaN |
-| *var00178* | Chlorophyll sample volume | N/A | N/A |  NaN |
-| *var00179* | Bottom Depth | N/A | N/A |  NaN |
 | *var00180* | Tidal Height | H | m | 1.0000 |
 | *var00181* | PAR | WQ_DIAG_TOT_PAR | N/A | 4.3100 |
 | *var00182* | Tilt | Tilt | N/A | 1.0000 |
