@@ -14,3 +14,16 @@ The relationship between the various iniatives, the CSIEM Environmental Informat
 
 
 ![CSIEM Environmental Information Management](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/Information_Management.png "CSIEM Environmental Information Management")
+
+
+## Data Collation
+
+
+The aim of the data collation step is to bring data together in a co-ordinated way. Data that is sourced and collated from various government agencies, researchers and industry groups is stored in a “data lake” (see Section 3.3.3) in their raw format. Each data provider is assigned a unique agency identifier, and datasets are also grouped based on the main programs or iniatives the collection was associated with. Raw data is stored in a rigid folder structure based on these two identifiers :
+
+```
+Agency/Program/ < ... data-sets ...>
+```
+
+![CSIEM Data Collation](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/data_collation.png "CSIEM Data Collation")
+
