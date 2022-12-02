@@ -12,3 +12,46 @@
 | Water Corporation | WC | Perth Seawater Desalination Plant | PSDP-SCADA | WQ Sensor | Action Required |
 | Water Corporation | WC | Perth Seawater Desalination Plant | PSDP-WQ | WQ Grab | Action Required |
 | Water Corporation | WC | Perth Seawater Desalination Plant | PSDP-BRINE | HYDRO Sensor | Action Required |
+<br>
+<br>
+| Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
+| :--- | :----: | :----: | :----: | :----: | ---: |
+| BP Refinery | BPR | BP Refinery Kwinana | BPR-WQ | WQ Grab | Action Required |
+| CSBP Limited | CSBP | CSBP Limited | CSBP-WQ | WQ Grab | Action Required |
+| Water Corporation | WC | Perth Coastal Waters 1995 |  |  | Action Required |
+| Department of Biodiversity, Conservation and Attractions | DBCA | Cockburn Sound Env Study (1970) | DEC-CSES |  | Action Required |
+| Department of Water and Environmental Regulation | DWER | Souther Metropolitan Coastal Waters (1990) | EPA-SMCW |  | Action Required |
+<br>
+<br>
+| Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
+| :--- | :----: | :----: | :----: | :----: | ---: |
+| Bureau of Meteorology | BOM | Australian Baseline Sea Level Monitoring Project | IDO | HYDRO Level | Action Required |
+| Bureau of Meteorology | BOM | Australia Rainfall and River Conditions | IDW | HYDRO Flow | Action Required |
+| Bureau of Meteorology | BOM | Australian Groundwater Data | NGIS | GW Level | Action Required |
+| University of Western Australia | UWA | CWR studies | CWR | WQ Sensor; HYDRO Sensor | Action Required |
+| University of Western Australia | UWA | SCEVO | AED | WQ Grab;WQ Sensor;WQ Profile;HYDRO Flow | Action Required |
+<br>
+<br>
+| Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
+| :--- | :----: | :----: | :----: | :----: | ---: |
+| Integrated Marine Observing System | IMOS | AMNM Mooring | AMNMMOORING | HYDRO Sensor | Data Lake |
+| Integrated Marine Observing System | IMOS | BGC | BGC | WQ Grab | Data Lake |
+| Integrated Marine Observing System | IMOS | ANMN Burst/Profiles | AMNMProfile | WQ Profile | Data Lake |
+| Department of Water and Environmental Regulation | DWER | Cockburn Sound Moorings | CSMOORING | WQ Sensor | Data Lake |
+| Tronox Kwinana Pigment Plant | TKPP | Tronox Kwinana Pigment Plant | TKPP-WQ | SED Grab | Data Lake |
+| Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP3 | WQ Grab | Data Lake |
+| Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP3.1 | WQ Sensor | Data Lake |
+| University of Western Australia | UWA | CWR CTD Profiling | CWRCTD | WQ Sensor | Data Lake |
+| University of Western Australia | UWA | GK-PAR | GK-PAR | WQ Sensor | Data Lake |
+<br>
+<br>
+| Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
+| :--- | :----: | :----: | :----: | :----: | ---: |
+| Bureau of Meteorology | BOM | Weather | IDY | MET General | Data Warehouse |
+| Department of Water and Environmental Regulation | DWER | Swan Canning Estuary Monitoring | SWANEST | WQ Grab | Data Warehouse |
+| Department of Water and Environmental Regulation | DWER | Swan Catchment Sampling | SWANCATCH | WQ GRAB; HYDRO Flow | Data Warehouse |
+| Department of Water and Environmental Regulation | DWER | Canning River Estuary Sampling | CANEST | WQ Grab | Data Warehouse |
+| Department of Water and Environmental Regulation | DWER | Cockburn Sound Marine Water Quality Monitoring | CSMWQ | WQ Grab | Data Warehouse |
+| Department of Transport | DOT | Coastal Data | TIDE | HYDRO Level | Data Warehouse |
+| Cockburn Sound Management Council | CSMC | Cockburn Sound Marine Water Quality Monitoring | CSMWQ-MAFRL | WQ Grab | Data Warehouse |
+| Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP5.1 | WQ Sensor; HYDRO Sensor; HYDRO Level | Data Warehouse |
