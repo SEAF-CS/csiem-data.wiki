@@ -1,7 +1,8 @@
 ## CSIEM Variables
 
 
-<font size="1">
+element {
+font-size: 50;
 <table width="100%">
 <tr>
 <th>Variable ID</th>
@@ -1880,3 +1881,4 @@
 <td>DIC</td>
 </tr>
 </table>
+}
