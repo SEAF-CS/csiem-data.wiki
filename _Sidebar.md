@@ -14,5 +14,5 @@
 [variables]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Variables
 ## Data
 - [BOM: IDY][idy]
-[idy]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/BOM_IDY.md
+[idy]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/BOM_IDY
 
