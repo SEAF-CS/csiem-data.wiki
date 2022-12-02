@@ -3,4 +3,4 @@
 
 
 
-#![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/DWER_SWANCATCH "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/DWER_SWANCATCH.png "Basemap")

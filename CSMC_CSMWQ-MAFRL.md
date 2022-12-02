@@ -3,4 +3,4 @@
 
 
 
-#![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/CSMC_CSMWQ-MAFRL "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/CSMC_CSMWQ-MAFRL.png "Basemap")
