@@ -2,7 +2,8 @@
 
 
 <font size="5" face="Courier New" >
-<table width="100<tr>
+<table>
+<tr>
 <th>Variable ID</th>
 <th>Name</th>
 <th>Units</th>
