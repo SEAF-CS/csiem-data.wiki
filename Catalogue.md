@@ -1,3 +1,10 @@
+### CSIEM Data Catalogue
+
+All data entering the sytem is recording in the ```csiem_data_catalogue.xlsx``` spreadsheet that can be found the data-lake directory in the cseim-data GitHub repository. A full outline of the latest CSIEM data catalogue is included in Appendix A: Data Catalogue. A summary overview diagram is shown below.
+
+![CSIEM Data Catalogue](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/dataflow.png "CSIEM Data Catalogue")
+
+
 ## High Priority
 
 
