@@ -1,6 +1,6 @@
-##BOM
-##IDY
-###9172
+## BOM
+## IDY
+### 9172
 ![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/BOM/IDY/BOM_9172/Map.png "Basemap")
 
 
@@ -68,8 +68,5 @@
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/BOM/IDY/BOM_9172/var00130.png "Image")
-
-
-![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/BOM/IDY/BOM_9172/var00152.png "Image")
 
 

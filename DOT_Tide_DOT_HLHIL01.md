@@ -1,6 +1,6 @@
-##DOT
-##Tide
-###HLHIL01
+## DOT
+## Tide
+### HLHIL01
 ![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DOT/Tide/DOT_HLHIL01/Map.png "Basemap")
 
 

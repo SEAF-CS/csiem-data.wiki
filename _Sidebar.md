@@ -20,7 +20,6 @@
 [tfv]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/TFV_Variables
 ## Data
 - [BOM: IDY][IDY]
-- [CSMC: CSMWQ-MAFRL][CSMWQ-MAFRL]
 - [DOT: Tide][Tide]
 - [DWER: CANEST][CANEST]
 - [DWER: CSMWQ][CSMWQ]
@@ -34,7 +33,6 @@
 
 
 [IDY]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/BOM_IDY
-[CSMWQ-MAFRL]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/CSMC_CSMWQ-MAFRL
 [Tide]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DOT_Tide
 [CANEST]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CANEST
 [CSMWQ]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CSMWQ

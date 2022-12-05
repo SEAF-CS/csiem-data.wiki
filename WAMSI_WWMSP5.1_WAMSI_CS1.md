@@ -1,6 +1,6 @@
-##WAMSI
-##WWMSP5.1
-###CS1
+## WAMSI
+## WWMSP5.1
+### CS1
 ![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/WAMSI/WWMSP5.1/WAMSI_CS1/Map.png "Basemap")
 
 

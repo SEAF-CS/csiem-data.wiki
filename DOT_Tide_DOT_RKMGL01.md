@@ -1,6 +1,6 @@
-##DOT
-##Tide
-###RKMGL01
+## DOT
+## Tide
+### RKMGL01
 ![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DOT/Tide/DOT_RKMGL01/Map.png "Basemap")
 
 

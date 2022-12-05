@@ -1,6 +1,6 @@
-##IMOS
-##amnmprofile
-###NRSROT PROFILE
+## IMOS
+## amnmprofile
+### NRSROT PROFILE
 ![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/IMOS/amnmprofile/IMOS_NRSROT_PROFILE/Map.png "Basemap")
 
 
