@@ -1,4 +1,4 @@
-### CSIEM Data Catalogue
+# CSIEM Data Catalogue
 
 All data entering the sytem is recording in the ```csiem_data_catalogue.xlsx``` spreadsheet that can be found the data-lake directory in the cseim-data GitHub repository.  A summary overview diagram is shown below.
 
