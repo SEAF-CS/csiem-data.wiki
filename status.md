@@ -1,6 +1,6 @@
 <HTML>
 <HEAD>
-<TITLE>AED Harvester Status Summary</TITLE>
+<H1>AED Harvester Status Summary</H1>
 </HEAD>
 <BODY>
 <TABLE>
