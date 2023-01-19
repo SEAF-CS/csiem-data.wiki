@@ -53,7 +53,7 @@ In the Host Name enter: projects.pawsey.org.au
 
 Port Number 443 (should be default)
 
-Enter the Access Key ID and Secret access key below (get these from the Pawsey Portal https://portal.pawsey.org.au/origin/portal/account/acaciabuckets). Make sure you select the appropriate storage name in the dropdown box on the portal (you will have a personal one 100gb storage and a Pawsey one).
+Enter the Access Key ID and Secret access key below (see Brendan Busch for access).
 
 Click view keys then create new keys.
 
