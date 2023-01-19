@@ -37,9 +37,9 @@ Default txt format for the SEAF platform
 
 ## Data Access
 
-An Access Key ID and Secret are requried to be able to access the data. Theey acn be obtained by contacting Brendan Busch (brendan.busch@uwa.edu.au).
+An Access Key ID and Secret are requried to be able to access the data. They can be obtained by contacting Brendan Busch (brendan.busch@uwa.edu.au).
 
-Data can be accessed a variety of ways, as the Pawsey storage is based upon Amazons S3 storage protocol. Below is a how-to for winscp.
+Data can be accessed a variety of ways, as the Pawsey storage is based upon Amazons S3 storage protocol. Below is a how-to for WinSCP.
 
 ### WinSCP
 
