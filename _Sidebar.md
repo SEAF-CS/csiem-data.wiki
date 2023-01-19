@@ -13,11 +13,16 @@
 - [Variable Catalogue][variables]
 - [TFV Variables][tfv]
 
+## Storage & Aaccess
+
+- [Data Storage][access]
 
 [home]: https://github.com/AquaticEcoDynamics/csiem-data/wiki
 [catalogue]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Catalogue
 [variables]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Variables
 [tfv]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/TFV_Variables
+[access]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Access
+
 ## Data
 - [BOM: IDY][IDY]
 - [DOT: Tide][Tide]
