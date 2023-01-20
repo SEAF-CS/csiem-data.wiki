@@ -30,7 +30,7 @@ The mat directory contains different Matlab mat file formatted files.
 * seaf.mat: All data variables in the units found in the variable catalogue
 * cockburn.mat: Subset of variable required for the TFV-AED model, converted into the units in the TFV catalogue.
 
-### SEAF
+### MARVL
 
 Default txt format for the SEAF platform
 
