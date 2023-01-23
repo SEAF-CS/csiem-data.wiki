@@ -209,7 +209,6 @@ As part of this standardisation, all incoming variables need to be converted int
 | *var00197* | AMPLITUDE3 | counts | counts |  |
 | *var00198* | CELL | m | m |  |
 | *var00199* | DENSITY ANOMALY | kg m-3 | kg m-3 |  |
-| *var00200* | FREE | FREE | FREE |  |
 | *var00201* | HEADING | Degrees clockwise from true North | Degrees clockwise from true North |  |
 | *var00202* | LOWER_UCUR | m s-1 | m s-1 |  |
 | *var00203* | LOWER_VCUR | m s-1 | m s-1 |  |

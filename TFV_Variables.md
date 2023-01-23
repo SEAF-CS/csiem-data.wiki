@@ -157,7 +157,6 @@
 | *var00197* | AMPLITUDE3 | AMPLITUDE3 | counts | 1.0000 |
 | *var00198* | CELL | CELL | m | 1.0000 |
 | *var00199* | DENSITY ANOMALY | DENSITY_ANOMALY | kg m-3 | 1.0000 |
-| *var00200* | FREE | WQ_OXY_OXY | mmol /m^3 | 31.2500 |
 | *var00201* | HEADING | HEADING | Degrees clockwise from true North | 1.0000 |
 | *var00202* | LOWER_UCUR | LOWER_UCUR | m s-1 | 1.0000 |
 | *var00203* | LOWER_VCUR | LOWER_VCUR | m s-1 | 1.0000 |

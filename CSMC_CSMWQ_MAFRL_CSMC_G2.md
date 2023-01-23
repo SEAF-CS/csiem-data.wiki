@@ -1,6 +1,6 @@
-##CSMC
-##CSMWQ MAFRL
-###G2
+## CSMC
+## CSMWQ MAFRL
+### G2
 ![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/CSMC/CSMWQ_MAFRL/CSMC_G2/Map.png "Basemap")
 
 
