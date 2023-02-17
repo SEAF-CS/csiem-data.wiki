@@ -62,6 +62,7 @@ A full outline of the latest CSIEM data catalogue is included below, subdivided 
 | Agency / Organisation | Agency ID | Program | Program Code | Data Classification | Import Status |
 | :--- | :----: | :----: | :----: | :----: | ---: |
 | Department of Water and Environmental Regulation | DWER | Cockburn Sound Moorings | CSMOORING | WQ Sensor | Data Lake |
+| Westport | WSPT | JPPL | JPPL-ADCP | HYDRO Sensor | Data Lake |
 | Tronox Kwinana Pigment Plant | TKPP | Tronox Kwinana Pigment Plant | TKPP-WQ | SED Grab | Data Lake |
 | Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP3 | WQ Grab | Data Lake |
 | Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP3.1 | WQ Sensor | Data Lake |
