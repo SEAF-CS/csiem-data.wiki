@@ -55,10 +55,6 @@ Port Number 443 (should be default)
 
 Enter the Access Key ID and Secret access key below (see Brendan Busch for access).
 
-Click view keys then create new keys.
-
-Copy both the Access Key and Secret Key into the appropriate fields in WinSCP.
-
 In the advanced menu ->Environment -> S3 
 
 Change URL style to ‘Path’
