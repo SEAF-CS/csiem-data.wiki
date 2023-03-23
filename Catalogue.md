@@ -69,7 +69,7 @@ A full outline of the latest CSIEM data catalogue is included below, subdivided 
 | Western Australian Marine Science Institution | WAMSI | WAMSI Westport Marine Science Program | WWMSP3.1 | WQ Sensor | Data Lake |
 | University of Western Australia | UWA | CWR CTD Profiling | CWRCTD | WQ Sensor | Data Lake |
 | University of Western Australia | UWA | GK-PAR | GK-PAR | WQ Sensor | Data Lake |
-| Department of Primary Industries and Regional Development | DPIRD | DPIRD Crab Research Temperature Logiing | DPIRD-TEMP | HYDRO Sensor | Data Lake |
+| Department of Primary Industries and Regional Development | DPIRD | DPIRD Crab Research Temperature Logging | DPIRD-TEMP | HYDRO Sensor | Data Lake |
 
 
 ## Import Finalised
