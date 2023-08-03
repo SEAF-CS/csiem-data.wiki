@@ -219,10 +219,10 @@ As part of this standardisation, all incoming variables need to be converted int
 | *var00208* | PRESSURE_SENSOR_DEPTH | metres | metres |  |
 | *var00209* | ROLL | degrees | degrees |  |
 | *var00210* | SPEED_OF_SOUND | m s-1 | m s-1 |  |
-| *var00211* | UCUR | m s-1 | m s-1 |  |
+| *var00211* | UCUR (eastward velocity) | m s-1 | m s-1 |  |
 | *var00212* | UPPER_UCUR | m s-1 | m s-1 |  |
 | *var00213* | UPPER_VCUR | m s-1 | m s-1 |  |
-| *var00214* | VCUR | m s-1 | m s-1 |  |
+| *var00214* | VCUR (northward velocity) | m s-1 | m s-1 |  |
 | *var00215* | WCUR | m s-1 | m s-1 |  |
 | *var00216* | light attenuation coefficient | m-1 | m-1 | light_attenuation_coefficient |
 | *var00217* | cell | cm | cm | cell |
@@ -276,5 +276,23 @@ As part of this standardisation, all incoming variables need to be converted int
 | *var00265* | TSSorganic | mg/L | mg/L | TSSorganic |
 | *var00266* | TSSinorganic | mg/L | mg/L | TSSinorganic |
 | *var00267* | DIC | mg/L | mg/L | DIC |
+| *var00268* | Pressure head | m | H | Pressure_head |
+| *var00269* | velocity x component of current | m/s | V_x | velocity_x_component_of_current |
+| *var00270* | velocity y component of current | m/s | V_y | velocity_y_component_of_current |
+| *var00271* | Significant waveheight | m | WVHT | Significant_waveheight |
+| *var00272* | Mean 1/3 waveheight | m | H_{1/3} | Mean_1_3_waveheight |
+| *var00273* | Mean 1/10 waveheight | m | H_{1/10} | Mean_1_10_waveheight |
+| *var00274* | Maximum waveheight | m | Hmax | Maximum_waveheight |
+| *var00275* | Mean wave height | m | Hmean | Mean_wave_Height |
+| *var00276* | Mean wave period | s | Tmean | Mean_wave_period |
+| *var00277* | Peak wave period | s | WVPER | Peak_wave_period |
+| *var00278* | Mean 1/3 period | s | T_{1/3} | Mean_1_3_period |
+| *var00279* | Mean 1/10 period | s | T_{1/10} | Mean_1_10_period |
+| *var00280* | Maximum wave period | s | Tmax | Maximum_wave_period |
+| *var00281* | Peak wave direction | deg | WVDIR | Peak_wave_direction |
+| *var00282* | Directional spread | deg | SprTp | Directional_spread |
+| *var00283* | Mean wave direction | deg | Mdir | Mean_wave_direction |
+| *var00284* | Current velocity | m/s | Vmag | Vmag |
+| *var00285* | Current direction | deg | Vdir | Vdir |
 
 

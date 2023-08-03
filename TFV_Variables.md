@@ -6,14 +6,14 @@
 | *var00001* | E coli | ECOLI_PASSIVE | cfu/100mL | 1.0000 |
 | *var00002* | Enterococci | ENTEROCOCCI_PASSIVE | cfu/100mL | 1.0000 |
 | *var00003* | TN:TP | TN_TP | mg N / mg P | 1.0000 |
-| *var00004* | Organic Nitrogen | ON | mmol C/m^3 | 71.4286 |
-| *var00005* | Organic Phosphorus | OP | mmol C/m^3 | 32.2581 |
+| *var00004* | Organic Nitrogen | ON | mmol /m^3 | 71.4286 |
+| *var00005* | Organic Phosphorus | OP | mmol /m^3 | 32.2581 |
 | *var00006* | Salinity | SAL | psu | 1.0000 |
 | *var00007* | Temperature | TEMP | ^{\circ}C | 1.0000 |
 | *var00008* | Depth | D | m | 1.0000 |
-| *var00009* | Total Nitrogen | WQ_DIAG_TOT_TN | mmol C/m^3 | 71.4286 |
-| *var00010* | Total Phosphorus | WQ_DIAG_TOT_TP | mmol C/m^4 | 32.2581 |
-| *var00011* | Total Organic Carbon | WQ_DIAG_TOT_TOC | mmol C/m^5 | 83.3333 |
+| *var00009* | Total Nitrogen | WQ_DIAG_TOT_TN | mmol /m^3 | 71.4286 |
+| *var00010* | Total Phosphorus | WQ_DIAG_TOT_TP | mmol /m^3 | 32.2581 |
+| *var00011* | Total Organic Carbon | WQ_DIAG_TOT_TOC | mmol /m^3 | 83.3333 |
 | *var00012* | Total Suspended Solids | WQ_DIAG_TOT_TSS | mg/L | 1.0000 |
 | *var00013* | Turbidity | WQ_DIAG_TOT_TURBIDITY | NTU | 1.0000 |
 | *var00014* | Chlorophyll-a | WQ_DIAG_PHY_TCHLA | \mug/L | 1.0000 |
@@ -131,9 +131,10 @@
 | *var00126* | DOP Mineralisation Rate | WQ_DIAG_OGM_DOP_MIN | mmol P/m^3/d | 1.0000 |
 | *var00127* | DOC Mineralisation Rate (anaerobic) | WQ_DIAG_OGM_DOC_ANAEROBIC | mmol C/m^3/d | 1.0000 |
 | *var00128* | DOC Mineralisation Rate (denitrification) | WQ_DIAG_OGM_DOC_DENIT | mmol C/m^3/d | 1.0000 |
-| *var00137* | pH | WQ_CAR_PH |  | 1.0000 |
+| *var00136* | Total TKN | WQ_DIAG_TOT_TKN | mmol /m^3 | 71.4286 |
+| *var00137* | pH | WQ_CAR_PH | - | 1.0000 |
 | *var00140* | Secchi depth | SECCHI_DEPTH | m | 1.0000 |
-| *var00145* | Discharge | FLOW | ML | 1.0000 |
+| *var00143* | Mean Discharge | FLOW | m/s | 1.0000 |
 | *var00150* | Mean Stage Height | H | m | 1.0000 |
 | *var00152* | Precipitation | PRECIP | m | 1.0000 |
 | *var00157* | Max Wind Speed | MAX_WIND_SPEED | m/s | 1.0000 |
@@ -167,10 +168,10 @@
 | *var00208* | PRESSURE_SENSOR_DEPTH | PRESSURE_SENSOR_DEPTH | metres | 1.0000 |
 | *var00209* | ROLL | ROLL | degrees | 1.0000 |
 | *var00210* | SPEED_OF_SOUND | SPEED_OF_SOUND | m s-1 | 1.0000 |
-| *var00211* | UCUR | UCUR | m s-1 | 1.0000 |
+| *var00211* | UCUR (eastward velocity) | UCUR | m s-1 | 1.0000 |
 | *var00212* | UPPER_UCUR | UPPER_UCUR | m s-1 | 1.0000 |
 | *var00213* | UPPER_VCUR | UPPER_VCUR | m s-1 | 1.0000 |
-| *var00214* | VCUR | VCUR | m s-1 | 1.0000 |
+| *var00214* | VCUR (northward velocity) | VCUR | m s-1 | 1.0000 |
 | *var00215* | WCUR | WCUR | m s-1 | 1.0000 |
 | *var00216* | light attenuation coefficient | light_attenuation_coefficient | m-1 | 1.0000 |
 | *var00217* | cell | cell | cm | 1.0000 |
@@ -224,5 +225,23 @@
 | *var00265* | TSSorganic | TSSorganic | mg/L | 1.0000 |
 | *var00266* | TSSinorganic | TSSinorganic | mg/L | 1.0000 |
 | *var00267* | DIC | DIC | mg/L | 1.0000 |
+| *var00268* | Pressure head |  |  |  NaN |
+| *var00269* | velocity x component of current |  |  |  NaN |
+| *var00270* | velocity y component of current |  |  |  NaN |
+| *var00271* | Significant waveheight | WVHT | m | 1.0000 |
+| *var00272* | Mean 1/3 waveheight |  |  |  NaN |
+| *var00273* | Mean 1/10 waveheight |  |  |  NaN |
+| *var00274* | Maximum waveheight |  |  |  NaN |
+| *var00275* | Mean wave height |  |  |  NaN |
+| *var00276* | Mean wave period |  |  |  NaN |
+| *var00277* | Peak wave period | WVPER | s | 1.0000 |
+| *var00278* | Mean 1/3 period |  |  |  NaN |
+| *var00279* | Mean 1/10 period |  |  |  NaN |
+| *var00280* | Maximum wave period |  |  |  NaN |
+| *var00281* | Peak wave direction | WVDIR | deg | 1.0000 |
+| *var00282* | Directional spread |  |  |  NaN |
+| *var00283* | Mean wave direction |  |  |  NaN |
+| *var00284* | Current velocity |  |  |  NaN |
+| *var00285* | Current direction |  |  |  NaN |
 
 
