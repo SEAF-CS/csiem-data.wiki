@@ -61,10 +61,16 @@
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6165318/var00007.png "Image")
 
 
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6165318/var00139.png "Image")
+
+
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6165318/var00009.png "Image")
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6165318/var00010.png "Image")
+
+
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6165318/var00012.png "Image")
 
 
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6165318/var00136.png "Image")

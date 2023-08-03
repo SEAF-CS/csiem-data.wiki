@@ -1,9 +1,12 @@
-#DWER: SWANEST
+#DWER: swanest
 
 
 
 
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/DWER_SWANEST.png "Basemap")
+![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/DWER_swanest.png "Basemap")
+
+
+Data Plots: [DWER_6144466](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_swanest_DWER_6144466)
 
 
 Data Plots: [DWER_6160118](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_SWANEST_DWER_6160118)

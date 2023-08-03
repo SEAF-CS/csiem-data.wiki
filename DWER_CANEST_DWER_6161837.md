@@ -70,6 +70,9 @@
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6161837/var00010.png "Image")
 
 
+![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6161837/var00012.png "Image")
+
+
 ![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/DWER/CANEST/DWER_6161837/var00136.png "Image")
 
 

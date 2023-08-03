@@ -40,3 +40,12 @@ Data Plots: [DWER_616178](https://github.com/AquaticEcoDynamics/csiem-data/wiki/
 
 
 Data Plots: [DWER_616189](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_SWANCATCH_DWER_616189)
+
+
+Data Plots: [DWER_6162925](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_SWANCATCH_DWER_6162925)
+
+
+Data Plots: [DWER_6164314](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_SWANCATCH_DWER_6164314)
+
+
+Data Plots: [DWER_6164462](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_SWANCATCH_DWER_6164462)
