@@ -46,3 +46,15 @@ Data Plots: [DWER_6142988](https://github.com/AquaticEcoDynamics/csiem-data/wiki
 
 
 Data Plots: [DWER_6142989](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CSMWQ_DWER_6142989)
+
+
+Data Plots: [DWER_6147030](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CSMWQ_DWER_6147030)
+
+
+Data Plots: [DWER_6147031](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CSMWQ_DWER_6147031)
+
+
+Data Plots: [DWER_6147034](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CSMWQ_DWER_6147034)
+
+
+Data Plots: [DWER_6147035](https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CSMWQ_DWER_6147035)
