@@ -1,9 +1,0 @@
-## WC
-## WC BMT
-### C6
-![Basemap](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/WC/WC_BMT/WC_C6/Map.png "Basemap")
-
-
-![IMage](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/summary/WC/WC_BMT/WC_C6/var00023.png "Image")
-
-
