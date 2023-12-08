@@ -10,6 +10,9 @@
 ## Governance
 
 - [Data Catalogue][catalogue]
+
+## Vocabularies
+
 - [Variable Catalogue][variables]
 - [TFV Variables][tfv]
 
@@ -17,31 +20,19 @@
 
 - [Data Storage][access]
 
+## Mapping
+
+
+## Data Overview
+
+
+## MARVL
+
+
 [home]: https://github.com/AquaticEcoDynamics/csiem-data/wiki
 [catalogue]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Catalogue
 [variables]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Variables
 [tfv]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/TFV_Variables
 [access]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Access
-## Data
-- [DWER: CANEST][CANEST]
-- [DWER: CSMOORING][CSMOORING]
-- [DWER: CSMWQ][CSMWQ]
-- [DWER: SWANCATCH][SWANCATCH]
-- [DWER: SWANEST][SWANEST]
-- [DWER: swanest][swanest]
-- [IMOS: BGC][BGC]
-- [IMOS: amnmprofile][amnmprofile]
-- [WC: WC_BMT][WC_BMT]
 
 
-
-
-[CANEST]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CANEST
-[CSMOORING]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CSMOORING
-[CSMWQ]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_CSMWQ
-[SWANCATCH]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_SWANCATCH
-[SWANEST]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_SWANEST
-[swanest]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/DWER_swanest
-[BGC]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/IMOS_BGC
-[amnmprofile]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/IMOS_amnmprofile
-[WC_BMT]:  https://github.com/AquaticEcoDynamics/csiem-data/wiki/WC_WC_BMT
