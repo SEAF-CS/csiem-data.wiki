@@ -22,12 +22,19 @@
 
 ## Mapping
 
+- [By Variable Name][variablemap]
+- [By Data Category][categorymap]
+- [By Agency][agencymap]
 
 ## Data Overview
 
 
 ## MARVL
 
+
+[variablemap]: https://brendan-busch.github.io/variables/
+[categorymap]: https://brendan-busch.github.io/categories/
+[agencymap]: https://brendan-busch.github.io/agencies/
 
 [home]: https://github.com/AquaticEcoDynamics/csiem-data/wiki
 [catalogue]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Catalogue
