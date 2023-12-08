@@ -17,15 +17,14 @@
 | *var00012* | Total Suspended Solids | WQ_DIAG_TOT_TSS | mg/L | 1.0000 |
 | *var00013* | Turbidity | WQ_DIAG_TOT_TURBIDITY | NTU | 1.0000 |
 | *var00014* | Chlorophyll-a | WQ_DIAG_PHY_TCHLA | \mug/L | 1.0000 |
-| *var00015* | Ruppia Biomass | WQ_MAC_RUPPIA | mmol C/m^2 | 1.0000 |
 | *var00016* | Suspended Solids #1 | WQ_NCS_SS1 | mg/L | 1.0000 |
-| *var00017* | Sediment Mass (SS1) | WQ_NCS_SS1_SED | g/m^2 | 1.0000 |
+| *var00017* | Sediment Mass #1 | WQ_NCS_SS1_SED | g/m^2 | 1.0000 |
 | *var00018* | Suspended Solids #2 | WQ_NCS_SS2 | mg/L | 1.0000 |
-| *var00019* | Sediment Mass (SS2) | WQ_NCS_SS2_SED | g/m^2 | 1.0000 |
+| *var00019* | Sediment Mass #2 | WQ_NCS_SS2_SED | g/m^2 | 1.0000 |
 | *var00020* | Suspended Solids #3 | WQ_NCS_SS3 | mg/L | 1.0000 |
-| *var00021* | Sediment Mass (SS3) | WQ_NCS_SS3_SED | g/m^2 | 1.0000 |
+| *var00021* | Sediment Mass #3 | WQ_NCS_SS3_SED | g/m^2 | 1.0000 |
 | *var00022* | Water Age | WQ_TRC_AGE | days | 1.0000 |
-| *var00023* | Oxygen | WQ_OXY_OXY | mmol /m^3 | 31.2500 |
+| *var00023* | Dissolved Oxygen | WQ_OXY_OXY | mmol /m^3 | 31.2500 |
 | *var00024* | Reactive Silica | WQ_SIL_RSI | mmol /m^3 | 35.5872 |
 | *var00025* | Ammonium | WQ_NIT_AMM | mmol /m^3 | 71.4286 |
 | *var00026* | Nitrate | WQ_NIT_NIT | mmol /m^3 | 71.4286 |
@@ -70,31 +69,28 @@
 | *var00065* | Ruppia Biomass (below-ground) | WQ_DIAG_MAC_MAC_BG | mmol C/m^2 | 1.0000 |
 | *var00066* | Ruppia Root Depth | WQ_DIAG_MAC_MAC_ROOT_DEPTH | m | 1.0000 |
 | *var00067* | Ruppia O2 Injection Rate | WQ_DIAG_MAC_MAC_ROOT_O2 | mmol O_2/m^2 | 1.0000 |
-| *var00068* | Sedimentation Velocity (SS1) | WQ_DIAG_NCS_SS1_VVEL | m/d | 1.0000 |
-| *var00069* | Sedimentation Rate (SS1) | WQ_DIAG_NCS_SS1_SET | g/m^3/d | 1.0000 |
-| *var00070* | Sedimentation Velocity (SS2) | WQ_DIAG_NCS_SS2_VVEL | m/d | 1.0000 |
-| *var00071* | Sedimentation Rate (SS2) | WQ_DIAG_NCS_SS2_SET | g/m^3/d | 1.0000 |
-| *var00072* | Sedimentation Velocity (SS3) | WQ_DIAG_NCS_SS3_VVEL | m/d | 1.0000 |
-| *var00073* | Sedimentation Rate (SS3) | WQ_DIAG_NCS_SS3_SET | g/m^3/d | 1.0000 |
+| *var00068* | SS1 Sedimentation Velocity | WQ_DIAG_NCS_SS1_VVEL | m/d | 1.0000 |
+| *var00069* | SS1 Sedimentation Rate | WQ_DIAG_NCS_SS1_SET | g/m^3/d | 1.0000 |
+| *var00070* | SS2 Sedimentation Velocity | WQ_DIAG_NCS_SS2_VVEL | m/d | 1.0000 |
+| *var00071* | SS2 Sedimentation Rate | WQ_DIAG_NCS_SS2_SET | g/m^3/d | 1.0000 |
+| *var00072* | SS3 Sedimentation Velocity | WQ_DIAG_NCS_SS3_VVEL | m/d | 1.0000 |
+| *var00073* | SS3 Sedimentation Rate | WQ_DIAG_NCS_SS3_SET | g/m^3/d | 1.0000 |
 | *var00074* | Sediment Mass | WQ_DIAG_NCS_SS_SED | g/m^2 | 1.0000 |
 | *var00075* | Critical Shear Stress | WQ_DIAG_NCS_TAU_0 | N/m^2 | 1.0000 |
 | *var00076* | Resuspension Rate | WQ_DIAG_NCS_EPSILON | g/m^2/d | 1.0000 |
-| *var00077* | Sediment Fraction (SS1) | WQ_DIAG_NCS_FS1 | v/v | 1.0000 |
-| *var00078* | Sediment Fraction (SS2) | WQ_DIAG_NCS_FS2 | v/v | 1.0000 |
-| *var00079* | Sediment Fraction (SS3) | WQ_DIAG_NCS_FS3 | v/v | 1.0000 |
-| *var00080* | Sedimentation Rate (SS) | WQ_DIAG_NCS_SET | g/m^3/d | 1.0000 |
+| *var00077* | SS1 Sediment Fraction | WQ_DIAG_NCS_FS1 | v/v | 1.0000 |
+| *var00078* | SS2 Sediment Fraction | WQ_DIAG_NCS_FS2 | v/v | 1.0000 |
+| *var00079* | SS3 Sediment Fraction | WQ_DIAG_NCS_FS3 | v/v | 1.0000 |
+| *var00080* | SS Sedimentation Rate | WQ_DIAG_NCS_SET | g/m^3/d | 1.0000 |
 | *var00081* | SS Net SWI Flux | WQ_DIAG_NCS_SWI | g/m^2/d | 1.0000 |
 | *var00082* | Change in SWI Position | WQ_DIAG_NCS_SWI_DZ | m | 1.0000 |
-| *var00083* | Resuspension Rate (SS) | WQ_DIAG_NCS_RESUS | g/m^2/d | 1.0000 |
+| *var00083* | SS Resuspension Rate | WQ_DIAG_NCS_RESUS | g/m^2/d | 1.0000 |
 | *var00084* | Bottom Shear Stress | WQ_DIAG_NCS_D_TAUB | N/m^2 | 1.0000 |
 | *var00085* | O2 Saturation | WQ_DIAG_OXY_SAT | % | 1.0000 |
-| *var00086* | O2 Dissolved Sediment Flux | WQ_DIAG_OXY_OXY_DSF | mmol O_2/m^2 | 1.0000 |
 | *var00087* | O2 Atmospheric Flux | WQ_DIAG_OXY_OXY_ATM | mmol O_2/m^2 | 1.0000 |
 | *var00088* | O2 Dissolved Sediment Exchange Rate | WQ_DIAG_OXY_OXY_DSFV | mmol O_2/m^3 | 1.0000 |
 | *var00089* | O2 Atmospheric Exchange Rate | WQ_DIAG_OXY_OXY_ATMV | mmol O_2/m^3 | 1.0000 |
 | *var00090* | Si Dissolved Sediment Flux | WQ_DIAG_SIL_DSF_RSI | mmol Si/m^2 | 1.0000 |
-| *var00091* | NH4 Dissolved Sediment Flux | WQ_DIAG_NIT_AMM_DSF | mmol N/m^2 | 1.0000 |
-| *var00092* | NO3 Dissolved Sediment Flux | WQ_DIAG_NIT_NIT_DSF | mmol N/m^2 | 1.0000 |
 | *var00093* | Nitrification Rate | WQ_DIAG_NIT_NITRIF | mmol N/m^3/d | 1.0000 |
 | *var00094* | Denitrification Rate | WQ_DIAG_NIT_DENIT | mmol N/m^3/d | 1.0000 |
 | *var00095* | Annamox Rate | WQ_DIAG_NIT_ANAMMOX | mmol N/m^3/d | 1.0000 |
@@ -104,12 +100,11 @@
 | *var00099* | PIP Resuspension Rate | WQ_DIAG_PHS_FRP_ADS_RES | mmol P/m^2/d | 1.0000 |
 | *var00100* | PIP Net SWI Flux | WQ_DIAG_PHS_FRP_ADS_SWI | mmol P/m^2/d | 1.0000 |
 | *var00101* | FRP Sorption Rate | WQ_DIAG_PHS_FRP_SRP | mmol P/m^3/d | 1.0000 |
-| *var00102* | FRP Dissolved Sediment Flux | WQ_DIAG_PHS_FRP_DSF | mmol P/m^2/d | 1.0000 |
 | *var00103* | DIP Atmospheric Deposition Flux | WQ_DIAG_PHS_DIP_ATM | mmol P/m^2/d | 1.0000 |
 | *var00104* | POC Sedimentation Rate | WQ_DIAG_OGM_POC_SET | mmol C/m^3/d | 1.0000 |
 | *var00105* | PON Sedimentation Rate | WQ_DIAG_OGM_PON_SET | mmol N/m^3/d | 1.0000 |
 | *var00106* | POP Sedimentation Rate | WQ_DIAG_OGM_POP_SET | mmol P/m^3/d | 1.0000 |
-| *var00107* | Sediment OM Fraction | WQ_DIAG_OGM_OM_SED_FRAC | v/v | 1.0000 |
+| *var00107* | OM Sediment Fraction | WQ_DIAG_OGM_OM_SED_FRAC | v/v | 1.0000 |
 | *var00108* | Chromophoric DOM | WQ_DIAG_OGM_CDOM | /m | 1.0000 |
 | *var00109* | Sediment Total Organic Carbon | WQ_DIAG_OGM_TOC_SED | mmol C/m^2 | 1.0000 |
 | *var00110* | Sediment Total Organic Nitrogen | WQ_DIAG_OGM_TON_SED | mmol N/m^2 | 1.0000 |
@@ -131,25 +126,27 @@
 | *var00126* | DOP Mineralisation Rate | WQ_DIAG_OGM_DOP_MIN | mmol P/m^3/d | 1.0000 |
 | *var00127* | DOC Mineralisation Rate (anaerobic) | WQ_DIAG_OGM_DOC_ANAEROBIC | mmol C/m^3/d | 1.0000 |
 | *var00128* | DOC Mineralisation Rate (denitrification) | WQ_DIAG_OGM_DOC_DENIT | mmol C/m^3/d | 1.0000 |
-| *var00136* | Total TKN | WQ_DIAG_TOT_TKN | mmol /m^3 | 71.4286 |
+| *var00134* | Specific Conductivity | COND | \muS/cm | 1.0000 |
+| *var00136* | Total Kjeldahl Nitrogen | WQ_DIAG_TOT_TKN | mmol /m^3 | 71.4286 |
 | *var00137* | pH | WQ_CAR_PH | - | 1.0000 |
-| *var00140* | Secchi depth | SECCHI_DEPTH | m | 1.0000 |
-| *var00143* | Mean Discharge | FLOW | m/s | 1.0000 |
-| *var00150* | Mean Stage Height | H | m | 1.0000 |
+| *var00140* | Secchi Depth | SECCHI_DEPTH | m | 1.0000 |
+| *var00145* | Daily Discharge | FLOW | ML | 1.0000 |
+| *var00150* | Stage Height | H | m | 1.0000 |
 | *var00152* | Precipitation | PRECIP | m | 1.0000 |
-| *var00157* | Max Wind Speed | MAX_WIND_SPEED | m/s | 1.0000 |
-| *var00180* | Tidal Height | H | m | 1.0000 |
-| *var00181* | PAR | WQ_DIAG_TOT_PAR | N/A | 4.3100 |
+| *var00153* | Air Temperature | AIRTEMP | ^{\circ}C | 1.0000 |
+| *var00156* | Relative Humidity | RELHUM | % | 1.0000 |
+| *var00157* | Wind Speed (max) | MAX_WIND_SPEED | m/s | 1.0000 |
+| *var00180* | Water Surface Height | H | m | 1.0000 |
 | *var00182* | Tilt | Tilt | N/A | 1.0000 |
-| *var00183* | WL - 410 | WQ_DIAG_OAS_IRR_BAND_1 | N/A | 10.0000 |
-| *var00184* | WL - 440 | WQ_DIAG_OAS_IRR_BAND_2 | N/A | 10.0000 |
-| *var00185* | WL - 490 | WQ_DIAG_OAS_IRR_BAND_3 | N/A | 10.0000 |
-| *var00186* | WL - 510 | WQ_DIAG_OAS_IRR_BAND_4 | N/A | 10.0000 |
-| *var00187* | WL - 550 | WQ_DIAG_OAS_IRR_BAND_5 | N/A | 10.0000 |
-| *var00188* | WL - 590 | WQ_DIAG_OAS_IRR_BAND_6 | N/A | 10.0000 |
-| *var00189* | WL - 635 | WQ_DIAG_OAS_IRR_BAND_7 | N/A | 10.0000 |
-| *var00190* | WL - 660 | WQ_DIAG_OAS_IRR_BAND_8 | N/A | 10.0000 |
-| *var00191* | WL - 700 | WQ_DIAG_OAS_IRR_BAND_9 | N/A | 10.0000 |
+| *var00183* | Spectral Radiative Flux (WL - 410µW) | WQ_DIAG_OAS_IRR_BAND_1 | N/A | 10.0000 |
+| *var00184* | Spectral Radiative Flux (WL - 440µW) | WQ_DIAG_OAS_IRR_BAND_2 | N/A | 10.0000 |
+| *var00185* | Spectral Radiative Flux (WL - 490µW) | WQ_DIAG_OAS_IRR_BAND_3 | N/A | 10.0000 |
+| *var00186* | Spectral Radiative Flux (WL - 510µW) | WQ_DIAG_OAS_IRR_BAND_4 | N/A | 10.0000 |
+| *var00187* | Spectral Radiative Flux (WL - 550µW) | WQ_DIAG_OAS_IRR_BAND_5 | N/A | 10.0000 |
+| *var00188* | Spectral Radiative Flux (WL - 590µW) | WQ_DIAG_OAS_IRR_BAND_6 | N/A | 10.0000 |
+| *var00189* | Spectral Radiative Flux (WL - 635µW) | WQ_DIAG_OAS_IRR_BAND_7 | N/A | 10.0000 |
+| *var00190* | Spectral Radiative Flux (WL - 660µW) | WQ_DIAG_OAS_IRR_BAND_8 | N/A | 10.0000 |
+| *var00191* | Spectral Radiative Flux (WL - 700µW) | WQ_DIAG_OAS_IRR_BAND_9 | N/A | 10.0000 |
 | *var00192* | ACCELERATIONX | ACCELERATIONX | m s-2 | 1.0000 |
 | *var00193* | ACCELERATIONY | ACCELERATIONY | m s-2 | 1.0000 |
 | *var00194* | ACCELERATIONZ | ACCELERATIONZ | m s-2 | 1.0000 |
@@ -173,10 +170,9 @@
 | *var00213* | UPPER_VCUR | UPPER_VCUR | m s-1 | 1.0000 |
 | *var00214* | VCUR (northward velocity) | VCUR | m s-1 | 1.0000 |
 | *var00215* | WCUR | WCUR | m s-1 | 1.0000 |
-| *var00216* | light attenuation coefficient | light_attenuation_coefficient | m-1 | 1.0000 |
-| *var00217* | cell | cell | cm | 1.0000 |
-| *var00218* | density | density | kg m-3 | 1.0000 |
-| *var00219* | fluorescence | fluorescence | - | 1.0000 |
+| *var00216* | Light Attenuation Coefficient | light_attenuation_coefficient | m-1 | 1.0000 |
+| *var00218* | Density | density | kg m-3 | 1.0000 |
+| *var00219* | Fluorescence | fluorescence | - | 1.0000 |
 | *var00220* | Prochlorococcus | Prochlorococcus | cellsmL | 1.0000 |
 | *var00221* | Synechococcus | Synechococcus | cellsmL | 1.0000 |
 | *var00222* | Picoeukaryotes | Picoeukaryotes | cellsmL | 1.0000 |
@@ -224,24 +220,53 @@
 | *var00264* | Nitrite | Nitrite | mg/L | 1.0000 |
 | *var00265* | TSSorganic | TSSorganic | mg/L | 1.0000 |
 | *var00266* | TSSinorganic | TSSinorganic | mg/L | 1.0000 |
-| *var00267* | DIC | DIC | mg/L | 1.0000 |
-| *var00268* | Pressure head |  |  |  NaN |
-| *var00269* | velocity x component of current |  |  |  NaN |
-| *var00270* | velocity y component of current |  |  |  NaN |
-| *var00271* | Significant waveheight | WVHT | m | 1.0000 |
-| *var00272* | Mean 1/3 waveheight |  |  |  NaN |
-| *var00273* | Mean 1/10 waveheight |  |  |  NaN |
-| *var00274* | Maximum waveheight |  |  |  NaN |
-| *var00275* | Mean wave height |  |  |  NaN |
-| *var00276* | Mean wave period |  |  |  NaN |
-| *var00277* | Peak wave period | WVPER | s | 1.0000 |
-| *var00278* | Mean 1/3 period |  |  |  NaN |
-| *var00279* | Mean 1/10 period |  |  |  NaN |
-| *var00280* | Maximum wave period |  |  |  NaN |
-| *var00281* | Peak wave direction | WVDIR | deg | 1.0000 |
-| *var00282* | Directional spread |  |  |  NaN |
-| *var00283* | Mean wave direction |  |  |  NaN |
-| *var00284* | Current velocity |  |  |  NaN |
-| *var00285* | Current direction |  |  |  NaN |
+| *var00267* | Dissolved Inorganic Carbon | DIC | mg/L | 1.0000 |
+| *var00271* | Significant Wave Height | WVHT | m | 1.0000 |
+| *var00277* | Peak Wave Period | WVPER | s | 1.0000 |
+| *var00281* | Peak Wave Direction | WVDIR | deg | 1.0000 |
+| *var00286* | Wind Speed (min) | min_wind_speed | m/s | 1.0000 |
+| *var00287* | Wind Direction (std) | wind_direction_std | ø | 1.0000 |
+| *var00288* | Station Level Pressure (max) | max_station_level_pressure | hPa | 1.0000 |
+| *var00289* | Station Level Pressure (min) | min_station_level_pressure | hPa | 1.0000 |
+| *var00290* | Station Level Pressure (std) | sea_level_pressure_std | hPa | 1.0000 |
+| *var00291* | Surface Solar Irradiance | mean_solar_raditation | W/m^2 | 1.0000 |
+| *var00292* | Surface Solar Irradiance (min) | min_solar_raditation | W/m^2 | 1.0000 |
+| *var00293* | Surface Solar Irradiance (max) | max_solar_raditation | W/m^2 | 1.0000 |
+| *var00294* | Surface Solar Irradiance (std) | solar_raditation_std | W/m^2 | 1.0000 |
+| *var00295* | Surface Photosynthetically Active Photon Flux (max) | max_PAR | µmol/m2/s | 1.0000 |
+| *var00296* | Surface Photosynthetically Active Photon Flux (min) | min_PAR | µmol/m2/s | 1.0000 |
+| *var00297* | Surface Photosynthetically Active Photon Flux (std) | PAR_STD | µmol/m2/s | 1.0000 |
+| *var00298* | Daily Surface Photosynthetically Active Photon Flux | TPAR | µmol/m2 | 1.0000 |
+| *var00299* | Daily Solar Irradiance | TSOLAR | MJ | 1.0000 |
+| *var00300* | Spectral Radiative Flux (WL - 398µW) | WL_398_uW | µW/cm2/nm | 1.0000 |
+| *var00301* | Spectral Radiative Flux (WL - 448µW) | WL_448_uW | µW/cm2/nm | 1.0000 |
+| *var00302* | Spectral Radiative Flux (WL - 470µW) | WL_470_uW | µW/cm2/nm | 1.0000 |
+| *var00303* | Spectral Radiative Flux (WL - 524µW) | WL_524_uW | µW/cm2/nm | 1.0000 |
+| *var00304* | Spectral Radiative Flux (WL - 554µW) | WL_554_uW | µW/cm2/nm | 1.0000 |
+| *var00305* | Spectral Radiative Flux (WL - 590µW) | WL_590_uW | µW/cm2/nm | 1.0000 |
+| *var00306* | Spectral Radiative Flux (WL - 628µW) | WL_628_uW | µW/cm2/nm | 1.0000 |
+| *var00307* | Spectral Radiative Flux (WL - 656µW) | WL_656_uW | µW/cm2/nm | 1.0000 |
+| *var00308* | Spectral Radiative Flux (WL - 699µW) | WL_699_uW | µW/cm2/nm | 1.0000 |
+| *var00309* | Spectral Photon Flux (WL - 398µmol) | WL_398_umol | µmol/m2/s | 1.0000 |
+| *var00310* | Spectral Photon Flux (WL - 448µmol) | WL_448_umol | µmol/m2/s | 1.0000 |
+| *var00311* | Spectral Photon Flux (WL - 470µmol) | WL_470_umol | µmol/m2/s | 1.0000 |
+| *var00312* | Spectral Photon Flux (WL - 524µmol) | WL_524_umol | µmol/m2/s | 1.0000 |
+| *var00313* | Spectral Photon Flux (WL - 554µmol) | WL_554_umol | µmol/m2/s | 1.0000 |
+| *var00314* | Spectral Photon Flux (WL - 590µmol) | WL_590_umol | µmol/m2/s | 1.0000 |
+| *var00315* | Spectral Photon Flux (WL - 628µmol) | WL_628_umol | µmol/m2/s | 1.0000 |
+| *var00316* | Spectral Photon Flux (WL - 656µmol) | WL_656_umol | µmol/m2/s | 1.0000 |
+| *var00317* | Spectral Photon Flux (WL - 699µmol) | WL_699_umol | µmol/m2/s | 1.0000 |
+| *var00318* | Daily Photosynthetically Active Photon Flux | Total_Par_day | µmol/m2/day | 1.0000 |
+| *var00320* | Fluorescence | Fluorescence_V | V | 1.0000 |
+| *var00321* | Logger Temperature | logger_temperature | C | 1.0000 |
+| *var00322* | Photosynthetically Active Photon Flux | WQ_DIAG_TOT_PAR | N/A | 4.3100 |
+| *var00323* | Surface Photosynthetically Active Photon Flux | surface_photosynthetically_active_photon_flux | µmol/m2/s | 1.0000 |
+| *var00324* | Posidonia Sinuosa Count | posidonia_sinuosa_count | counts | 1.0000 |
+| *var00325* | Posidonia Sinuosa Density | posidonia_sinuosa_density | counts/m2 | 1.0000 |
+| *var00326* | Posidonia Sinuosa Above Ground Biomass | posidonia_sinuosa_above_ground_biomass | µmol C/m2 | 1.0000 |
+| *var00327* | Posidonia Sinuosa Below Ground Biomass | posidonia_sinuosa_below_ground_biomass | µmol C/m2 | 1.0000 |
+| *var00328* | Phaeophytin-a | phaeophytin_a | µg/l | 1.0000 |
+| *var00351* | Posidonia Sinuosa Total Biomass | posidonia_sinuosa_total_biomass | µmol C/m2 | 1.0000 |
+| *var00352* | Posidonia Sinuosa Dry Weight | posidonia_sinuosa_dry_weight | g | 1.0000 |
 
 
