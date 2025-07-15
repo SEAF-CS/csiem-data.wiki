@@ -14,6 +14,9 @@ For more information see https://github.com/AquaticEcoDynamics/csiem-data/wiki/A
 
 Passwords in dropbox
 
+Data lake is approximately 80GB in size
+Data warehouse is approximately 90GB in size 
+
 # Organising your working folder
 
 co-locate the data folder 
