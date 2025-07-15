@@ -21,8 +21,10 @@ csiem-data/
   code/
   data-governance/
   data-mapping/
+  data-warehouse/
+  data-lake/
 ```
-
+# Pipeline process
 
 
 
