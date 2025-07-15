@@ -12,5 +12,21 @@ This is approximately 2GB in size
 
 For more information see https://github.com/AquaticEcoDynamics/csiem-data/wiki/Access
 
+# Organising your working folder
+
+co-locate the data folder 
+
+```
+csiem-data/
+  code/
+  data-governance/
+  data-mapping/
+```
+
+
+
+
+
+
 
  
