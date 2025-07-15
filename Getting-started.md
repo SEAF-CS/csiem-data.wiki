@@ -6,5 +6,11 @@ To get started you need to first clone csiem-data repository and secondly access
 
 git clone git@github.com:AquaticEcoDynamics/csiem-data
 
+This is approximately 2GB in size
+
+# Accessing data from storage
+
+For more information see https://github.com/AquaticEcoDynamics/csiem-data/wiki/Access
+
 
  
