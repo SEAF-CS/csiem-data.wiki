@@ -57,10 +57,6 @@ Load raw time series from data-lake/AGENCY_NAME/*.csv.
 * Drop missing or invalid entries
 * Harmonize timestamps, variable names, units
 
-### Structure the dataset:
-* Match observations to metadata
-* Group or sort as needed
-
 ### Output Structure
 Each agency-specific output contains three synchronized versions of the same dataset:
 
