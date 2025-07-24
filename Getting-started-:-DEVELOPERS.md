@@ -60,7 +60,7 @@ The core processing steps are:
 * Match observations to metadata
 * Group or sort as needed
 
-### ## Output Structure
+### Output Structure
 Each agency-specific output contains three synchronized versions of the same dataset:
 
 * data.csv – standard delimited format
