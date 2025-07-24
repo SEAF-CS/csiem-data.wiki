@@ -32,9 +32,17 @@ csiem-data/
 ```
 # Pipeline process
 
+The CSIEM data pipeline consists of a modular process that ingests, filters, and transforms environmental monitoring data from the data lake into a structured data warehouse. The output is a collection of ..csv, .mat and .parquet files organized by agency and suitable for MATLAB-based visualization tools such as MARVL.
 
+## Input Files Required 
 
+the pipeline requires the following .mat files for metadata, typically located in csiem-data/code/actions/:
 
+* agency.mat
 
+* varkey.mat
 
+* sitekey.mat
+
+These contain reference mappings for agency codes, variable keys, and site identifiers. Raw environmental observations are sourced from the data-lake/ folder in CSV or .mat format.
  
