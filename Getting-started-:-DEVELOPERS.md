@@ -50,7 +50,8 @@ These contain reference mappings for agency codes, variable keys, and site ident
 
 The core processing steps are:
 
-### Read raw data: Load raw time series from data-lake/AGENCY_NAME/*.csv.
+### Read raw data: 
+Load raw time series from data-lake/AGENCY_NAME/*.csv.
 
 ### Clean and filter:
 * Drop missing or invalid entries
