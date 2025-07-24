@@ -58,7 +58,7 @@ Load raw time series from data-lake/AGENCY_NAME/*.csv.
 * Harmonize timestamps, variable names, units
 
 ### Output Structure
-Each agency-specific output contains three synchronized versions of the same dataset:
+Each agency-specific output contains three synchronized versions of the data:
 
 * data.csv – standard delimited format
 * data.parquet – optimized for analytical processing and columnar access
