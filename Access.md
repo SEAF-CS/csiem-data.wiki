@@ -1,6 +1,6 @@
-# Repository access
+# Repository Access
 
-The csiem-data GitHub repository hosts the code and catalogue, but does not has the bulk data storage. To access the repository, use a client like GitHub Desktop, or download from the command line via:
+The `csiem-data` GitHub repository hosts the code and catalogue, but does not has the bulk data storage. To access the repository, use a client like GitHub Desktop, or download from the command line via:
 
 `git clone git@github.com:SEAF-CS/csiem-data`
 
