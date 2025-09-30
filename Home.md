@@ -1,10 +1,11 @@
 # CSIEM environmental data management
 
 
+A total of 165Gb of environmental data has been compiled for use in environmental assessment of Cockburn Sound.
 
-The goal of the CSIEM Environmental Information Management framework, as presented herein, is to allow compatibility, inter-operability and between crticial data assets, and version control as is required for the development of a comprehensive and integrated modelling platform.
+The goal of the CSIEM environmental data management repository, as presented herein, is to allow compatibility, inter-operability and comparison of these critical data assets. Version control and data governance is required to ensure a comprehensive and integrated modelling platform.
 
-The data repository is based around the following structure:
+This data repository is based around the following structure:
 
 ```
 csiem-data/
@@ -12,8 +13,8 @@ csiem-data/
 18M	./data-governance
 31M	./data-mapping
 165M	./summary-images
-98G	./data-lake
-65G	./data-warehouse
+98G	./data-lake          ! Raw data not included in this GitHub repository : see access for further information. 
+65G	./data-warehouse.    ! Ingested (standardised) data not included in this repository : see access for further information. 
 TOTAL = 165G	
 ```
 
