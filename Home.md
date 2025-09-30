@@ -5,6 +5,8 @@ A total of 165Gb of environmental data has been compiled for use in environmenta
 
 The goal of the CSIEM environmental data management repository, as presented herein, is to allow compatibility, inter-operability and comparison of these critical data assets. Version control and data governance is required to ensure a comprehensive and integrated modelling platform.
 
+## Structure for the data repository
+
 This data repository is based around the following structure:
 
 ```
@@ -18,6 +20,7 @@ csiem-data/
 TOTAL = 165G	
 ```
 
+## Understanding the storage of data within the repository
 
 The repository is built around a framework that brings together three separate steps in the data "federation" process:
 
@@ -31,7 +34,7 @@ The relationship between the various iniatives, the CSIEM environmental data man
 ![CSIEM Environmental Information Management](https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/Information_Management.png "CSIEM Environmental Information Management")
 
 
-## Data Collation
+### Data Collation
 
 The aim of the data collation step is to bring data together in a co-ordinated way. Data that is sourced and collated from various government agencies, researchers and industry groups is stored in a “data lake” in their raw format. Each data provider is assigned a unique agency identifier, and datasets are also grouped based on the main programs or iniatives the collection was associated with. Raw data is stored in a rigid folder structure based on these two identifiers :
 
