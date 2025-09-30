@@ -9,12 +9,12 @@ This data repository is based around the following structure:
 
 ```
 csiem-data/
-171M	./code
-18M	./data-governance
-31M	./data-mapping
-165M	./summary-images
-98G	./data-lake          ! Raw data not included in this GitHub repository : see access for further information. 
-65G	./data-warehouse.    ! Ingested (standardised) data not included in this repository : see access for further information. 
+171M    ./code
+18M     ./data-governance
+31M     ./data-mapping
+165M    ./summary-images
+98G     ./data-lake          ! Raw data not included in this GitHub repository : see access for further information. 
+65G     ./data-warehouse.    ! Ingested (standardised) data not included in this repository : see access for further information. 
 TOTAL = 165G	
 ```
 
