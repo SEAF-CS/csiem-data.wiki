@@ -23,6 +23,7 @@
 ## Data Overview
 
 - [Data Snapshot][snapshot]
+- [Summary Images][images]
 
 ## Maps (NOTE: may not be current)
 
@@ -45,5 +46,6 @@
 [access]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Access
 [snapshot]: https://github.com/SEAF-CS/csiem-data/blob/main/data-governance/csiem_data_snapshot.pdf
 [mapimage]: https://github.com/SEAF-CS/csiem-data/tree/main/data-mapping/By%20Theme
+[images]: https://github.com/SEAF-CS/csiem-data/tree/main/summary-images
 
 
