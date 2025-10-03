@@ -26,7 +26,7 @@
 
 ## Mapping (NOTE: outdated)
 
-- [Reference Images][snapshot]
+- [Reference Images][mapimage]
 - [Interactive (By Variable)][variablemap]
 - [Interactive (By Category)][categorymap]
 - [Interactive (By Agency)][agencymap]
@@ -44,5 +44,6 @@
 [tfv]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/TFV_Variables
 [access]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Access
 [snapshot]: https://github.com/SEAF-CS/csiem-data/blob/main/data-governance/csiem_data_snapshot.pdf
+[mapimage]: https://github.com/SEAF-CS/csiem-data/tree/main/data-mapping/By%20Theme
 
 
