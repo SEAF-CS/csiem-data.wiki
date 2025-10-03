@@ -20,7 +20,7 @@
 
 - [Data Storage][access]
 
-## Mapping
+## Mapping (NOTE: outdated)
 
 - [By Variable Name][variablemap]
 - [By Data Category][categorymap]
@@ -29,7 +29,6 @@
 ## Data Overview
 
 
-## MARVL
 
 
 [variablemap]: https://brendan-busch.github.io/variables/
