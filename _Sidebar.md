@@ -24,7 +24,7 @@
 
 - [Data Snapshot][snapshot]
 
-## Mapping (NOTE: outdated)
+## Maps (NOTE: may not be current)
 
 - [Reference Images][mapimage]
 - [Interactive (By Variable)][variablemap]
