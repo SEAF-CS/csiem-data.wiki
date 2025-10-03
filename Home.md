@@ -1,4 +1,4 @@
-# CSIEM environmental data management
+# CSIEM environmental data collection
 
 
 A total of 165Gb of environmental data has been compiled for use in environmental assessment of Cockburn Sound. These data are sourced from over a dozen agencies and disciplines.
