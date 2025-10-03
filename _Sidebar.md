@@ -20,13 +20,16 @@
 
 - [Data Storage][access]
 
+## Data Overview
+
+- [Data Snapshot][snapshot]
+
 ## Mapping (NOTE: outdated)
 
 - [By Variable Name][variablemap]
 - [By Data Category][categorymap]
 - [By Agency][agencymap]
 
-## Data Overview
 
 
 
@@ -40,5 +43,6 @@
 [variables]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Variables
 [tfv]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/TFV_Variables
 [access]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Access
+[snapshot]: https://github.com/SEAF-CS/csiem-data/blob/main/data-governance/csiem_data_snapshot.pdf
 
 
