@@ -1,4 +1,4 @@
-<img src="https://github.com/AquaticEcoDynamics/csiem-data/wiki/images/aed-transparent-background.png">  
+<img src="https://github.com/SEAF-CS/.github/blob/main/profile/wamsi.png">  
 
 
 # CSIEM Data Wiki
@@ -13,7 +13,7 @@
 
 ## Vocabularies
 
-- [Variable Catalogue][variables]
+- [Master Variable List][variables]
 - [TFV Variables][tfv]
 
 ## Storage & Access
@@ -26,10 +26,10 @@
 
 ## Mapping (NOTE: outdated)
 
-- [By Variable Name][variablemap]
-- [By Data Category][categorymap]
-- [By Agency][agencymap]
-
+- [Reference Images][snapshot]
+- [Interactive (By Variable)][variablemap]
+- [Interactive (By Category)][categorymap]
+- [Interactive (By Agency)][agencymap]
 
 
 
