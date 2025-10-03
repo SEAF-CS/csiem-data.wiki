@@ -27,7 +27,7 @@
 
 ## Maps (NOTE: may not be current)
 
-- [Reference Images][mapimage]
+- [Reference Locations][mapimage]
 - [Interactive (By Variable)][variablemap]
 - [Interactive (By Category)][categorymap]
 - [Interactive (By Agency)][agencymap]
