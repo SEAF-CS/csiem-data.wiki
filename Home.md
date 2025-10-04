@@ -7,6 +7,8 @@ The goal of this CSIEM environmental data management repository is to support th
 
 The data system has a standard sub-folder structure as shown below. For more information on aspects of the setup, refer to the wiki pages on the right hand side. For more information, see the [The Cockburn Sound Integrated Ecosystem Model Manual](https://aquaticecodynamics.github.io/csiem-science/index.html)
 
+<br>
+
 ## Structure for the data repository
 
 This data repository is based around the following structure:
@@ -21,6 +23,8 @@ csiem-data/
 65G     ./data-warehouse.    ! Ingested (standardised) data not included in this repository : see access for further information. 
 TOTAL = 165G	
 ```
+
+<br>
 
 ## Understanding the storage of data within the repository
 
