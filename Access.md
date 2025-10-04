@@ -6,6 +6,8 @@ The `csiem-data` GitHub repository hosts the import and processing code, keys an
 
 Once you have the main repository, follow the below steps to source the data, and include it in the `csiem-data` directory.
 
+<br>
+
 # Data Storage
 
 All raw and processed data is stored on Pawsey Supercomputing Centre's Acacia S3 storage, within the "csiem" bucket. Raw data is stored in the data-lake directory, and all processed data is stored in the data-warehouse directory.
@@ -43,8 +45,9 @@ The mat directory contains different Matlab mat binary files.
 
 A collection of raw data summary sheets for each ingested site/variable.
 
+<br>
 
-## Data Access
+# Data Access
 
 An Access Key ID and Secret are requried to be able to access the data. They can be obtained by contacting Brendan Busch (brendan.busch@uwa.edu.au).
 
