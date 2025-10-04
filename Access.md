@@ -25,7 +25,8 @@ There are currently three separate directories within the data-warehouse:
 
 * csv
 * mat
-* marvl
+* parquet
+* data-images
 
 ### CSV
 
@@ -33,14 +34,14 @@ The csv directory contains data that has been directly imported from the data la
 
 ### MAT
 
-The mat directory contains different Matlab mat file formatted files.
+The mat directory contains different Matlab mat binary files.
 
 * seaf.mat: All data variables in the units found in the variable catalogue
 * cockburn.mat: Subset of variable required for the TFV-AED model, converted into the units in the TFV catalogue.
 
-### MARVL
+### data-images
 
-Default txt format for the SEAF platform
+A collection of raw data summary sheets for each ingested site/variable.
 
 
 ## Data Access
