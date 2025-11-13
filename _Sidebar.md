@@ -24,6 +24,7 @@
 
 - [Data Snapshot][snapshot]
 - [Summary Images][images]
+- [MARVL Viewer][viewer]
 
 ## Maps (NOTE: may not be current)
 
@@ -47,5 +48,6 @@
 [snapshot]: https://github.com/SEAF-CS/csiem-data/blob/main/data-governance/csiem_data_snapshot.pdf
 [mapimage]: https://github.com/SEAF-CS/csiem-data/tree/main/data-mapping/By%20Theme
 [images]: https://github.com/SEAF-CS/csiem-data/tree/main/summary-images
+[viewer]: https://csiem-mv.seaf.org.au
 
 
